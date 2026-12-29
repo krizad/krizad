@@ -71,40 +71,72 @@ I'm a **Full Stack Developer** with a passion for Full-Stack Innovation. My expe
 <table width="100%" border="0">
   <tr>
     <td width="50%" valign="top">
-      <h4>🕹️ KZ Game Hub</h4>
-      <p>Real-time multiplayer online gaming platform featuring custom lobbies. Built with Next.js, NestJS, and Socket.io.</p>
+      <h4>🎵 PartyTube</h4>
+      <p>Collaborative real-time YouTube music &amp; karaoke queue for parties. Built with Next.js, Socket.io, and Turborepo.</p>
+      <p><a href="https://github.com/krizad/party-tube">💻 GitHub Repo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🪲 Tracebox</h4>
+      <p>Privacy-first Chrome Extension (MV3) acting as a bug flight recorder for developers and QA.</p>
+      <p><a href="https://github.com/krizad/tracebox">💻 GitHub Repo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎮 Party Games Hub</h4>
+      <p>Open-source real-time multiplayer party games for friends (no accounts, no database). Built with Next.js &amp; Socket.io.</p>
       <p>
-        <a href="https://kz-game-hub.vercel.app">🚀 Live Demo</a> &nbsp;•&nbsp; 
-        <a href="https://github.com/krizad/kz-game-hub">💻 GitHub Repo</a>
+        <a href="https://kz-game-hub.vercel.app">🚀 Live Demo</a> &nbsp;•&nbsp;
+        <a href="https://github.com/krizad/party-games-hub">💻 GitHub Repo</a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h4>📈 YT Trend Tracker</h4>
-      <p>Monitors Views Per Hour (VPH) to identify viral videos in real-time. Built with Next.js, NestJS, and Supabase.</p>
+      <p>Monitors Views Per Hour (VPH) to identify viral YouTube videos in real-time. Built with Next.js, NestJS, and Supabase.</p>
       <p>
-        <a href="https://yt-trend-tracker-web.vercel.app/">🚀 Live Demo</a> &nbsp;•&nbsp; 
+        <a href="https://yt-trend-tracker-web.vercel.app/">🚀 Live Demo</a> &nbsp;•&nbsp;
         <a href="https://github.com/krizad/yt-trend-tracker">💻 GitHub Repo</a>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4>🃏 Coup Discord Activity</h4>
+      <p>Real-time multiplayer bluffing card game running as a Discord Activity. Built with Colyseus &amp; React 19.</p>
+      <p><a href="https://github.com/krizad/discord-activity-game">💻 GitHub Repo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧱 Realtime Game Baseplate</h4>
+      <p>Server-authoritative baseplate for building realtime multiplayer games with Next.js, NestJS, and Socket.io.</p>
+      <p><a href="https://github.com/krizad/realtime-game-baseplate">💻 GitHub Repo</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎯 Valorant Store Bot</h4>
+      <p>Daily store &amp; inventory Discord bot with visual 2x2 Canvas banners and SSID web portal.</p>
+      <p><a href="https://github.com/krizad/valorant-store-bot">💻 GitHub Repo</a></p>
+    </td>
+    <td width="50%" valign="top">
       <h4>⚖️ Koom-Mai</h4>
       <p>Offline-capable unit price comparison PWA with multi-unit support. Built with Next.js and Tailwind CSS.</p>
       <p>
-        <a href="https://krizad.github.io/koom-mai/">🚀 Live Demo</a> &nbsp;•&nbsp; 
+        <a href="https://krizad.github.io/koom-mai/">🚀 Live Demo</a> &nbsp;•&nbsp;
         <a href="https://github.com/krizad/koom-mai">💻 GitHub Repo</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🛡️ Insurance Sales</h4>
-      <p>Professional profile platform for insurance agents with automated workflow notifications. Built with Next.js and Prisma.</p>
-      <p>
-        <a href="https://chanidapamtl.com">🚀 Live Demo</a>
       </p>
     </td>
   </tr>
 </table>
+
+#### 🎮 Creative &amp; Mini Games
+- **[Brand Logo Guess](https://github.com/krizad/brand-logo-guess)** — Thai &amp; international brand guessing game (212 brands) with 9:16 Clip Studio
+- **[Ball Race Studio](https://github.com/krizad/ball-race-studio)** — Marble race builder &amp; vertical 9:16 video studio for TikTok/Reels
+- **[Reverse Flappy Bird](https://github.com/krizad/reverse-flappy-bird)** — Arcade game where you play as the green pipe
+
+#### 📦 Open-Source Thai Utility Packages
+- **[@krizad/thai-address-helper](https://github.com/krizad/thai-address-helper-package)** — Lightweight Thai address &amp; zipcode lookup engine
+- **[@krizad/thai-id-helper](https://github.com/krizad/thai-id-helper-package)** — Validate, format, mask, and parse Thai national ID numbers
+- **[@krizad/thai-financial-holiday-helper](https://github.com/krizad/thai-financial-holiday-helper-package)** — Thai financial institution holidays synced from Bank of Thailand API
 
 ---
 
