@@ -138,6 +138,9 @@ I'm a **Full Stack Developer** with a passion for Full-Stack Innovation. My expe
 - **[@krizad/thai-id-helper](https://github.com/krizad/thai-id-helper-package)** — Validate, format, mask, and parse Thai national ID numbers
 - **[@krizad/thai-financial-holiday-helper](https://github.com/krizad/thai-financial-holiday-helper-package)** — Thai financial institution holidays synced from Bank of Thailand API
 
+#### 🧰 Starter Templates &amp; Boilerplates
+- **[krizad-templates](https://github.com/krizad/krizad-templates)** — 5 self-contained starter templates (Fullstack Next.js 16 + NestJS 11 + Prisma 7, Next.js 16, NestJS + Prisma, Go Gin, Java 21 Spring Boot) with a zero-dependency CLI scaffolder &amp; path-filtered CI
+
 ---
 
 ### 🏆 GitHub Trophies
