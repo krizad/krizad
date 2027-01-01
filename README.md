@@ -133,10 +133,18 @@ I'm a **Full Stack Developer** with a passion for Full-Stack Innovation. My expe
 - **[Ball Race Studio](https://github.com/krizad/ball-race-studio)** — Marble race builder &amp; vertical 9:16 video studio for TikTok/Reels
 - **[Reverse Flappy Bird](https://github.com/krizad/reverse-flappy-bird)** — Arcade game where you play as the green pipe
 
-#### 📦 Open-Source Thai Utility Packages
-- **[@krizad/thai-address-helper](https://github.com/krizad/thai-address-helper-package)** — Lightweight Thai address &amp; zipcode lookup engine
-- **[@krizad/thai-id-helper](https://github.com/krizad/thai-id-helper-package)** — Validate, format, mask, and parse Thai national ID numbers
-- **[@krizad/thai-financial-holiday-helper](https://github.com/krizad/thai-financial-holiday-helper-package)** — Thai financial institution holidays synced from Bank of Thailand API
+#### 📦 KriZad Thai Helpers (Zero-Dependency Open-Source npm Suite)
+
+All 6 packages share full TypeScript types, dual ESM/CJS exports, GitHub Actions CI &amp; OIDC publishing, and unified bilingual (TH/EN) interactive demo sites.
+
+| Package | Version | Description | Demo |
+| --- | :---: | --- | :---: |
+| **[@krizad/thai-id-helper](https://github.com/krizad/thai-id-helper-package)** | [![npm](https://img.shields.io/npm/v/@krizad/thai-id-helper.svg?style=flat-square)](https://www.npmjs.com/package/@krizad/thai-id-helper) | Validate, format, mask (PDPA), decode 77 provinces + 927 districts, explain every digit &amp; check Laser IDs | [Live Demo](https://krizad.github.io/thai-id-helper-package/) |
+| **[@krizad/thai-address-helper](https://github.com/krizad/thai-address-helper-package)** | [![npm](https://img.shields.io/npm/v/@krizad/thai-address-helper.svg?style=flat-square)](https://www.npmjs.com/package/@krizad/thai-address-helper) | Prefix-aware Thai address search, multi-token queries, cascading dropdowns &amp; zipcode reverse lookup | [Live Demo](https://krizad.github.io/thai-address-helper-package/) |
+| **[@krizad/thai-financial-holiday-helper](https://github.com/krizad/thai-financial-holiday-helper-package)** | [![npm](https://img.shields.io/npm/v/@krizad/thai-financial-holiday-helper.svg?style=flat-square)](https://www.npmjs.com/package/@krizad/thai-financial-holiday-helper) | BOT Thai financial institution holidays, business-day math &amp; live feed loader | [Live Demo](https://krizad.github.io/thai-financial-holiday-helper-package/) |
+| **[@krizad/thai-baht-text](https://github.com/krizad/thai-baht-text-package)** | [![npm](https://img.shields.io/npm/v/@krizad/thai-baht-text.svg?style=flat-square)](https://www.npmjs.com/package/@krizad/thai-baht-text) | Thai Baht text converter (Royal Institute), number words, Thai digits &amp; currency formatting | [Live Demo](https://krizad.github.io/thai-baht-text-package/) |
+| **[@krizad/thai-phone-helper](https://github.com/krizad/thai-phone-helper-package)** | [![npm](https://img.shields.io/npm/v/@krizad/thai-phone-helper.svg?style=flat-square)](https://www.npmjs.com/package/@krizad/thai-phone-helper) | Thai phone validator, `+66`/E.164 formatter, PDPA masker &amp; NBTC area codes | [Live Demo](https://krizad.github.io/thai-phone-helper-package/) |
+| **[@krizad/thai-date-helper](https://github.com/krizad/thai-date-helper-package)** | [![npm](https://img.shields.io/npm/v/@krizad/thai-date-helper.svg?style=flat-square)](https://www.npmjs.com/package/@krizad/thai-date-helper) | Buddhist Era (พ.ศ.) date formatter (5 styles), strict Thai date parser &amp; relative time | [Live Demo](https://krizad.github.io/thai-date-helper-package/) |
 
 #### 🧰 Starter Templates &amp; Boilerplates
 - **[krizad-templates](https://github.com/krizad/krizad-templates)** — 5 self-contained starter templates (Fullstack Next.js 16 + NestJS 11 + Prisma 7, Next.js 16, NestJS + Prisma, Go Gin, Java 21 Spring Boot) with a zero-dependency CLI scaffolder &amp; path-filtered CI
